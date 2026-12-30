@@ -1,0 +1,9 @@
+data/
+build/
+__pycache__/
+*.pyc
+.env
+secrets/
+
+# Machine-specific build settings (tectonic paths)
+tools/local.ps1
